@@ -54,19 +54,19 @@ Provides a comprehensive overview of commercial performance across product categ
 
 Evaluates SKU productivity, product profitability, collection performance and the relationship between discounting and gross profit margins.
 
-![Merchandising Dashboard](Merchandising-Dashboard.png)
+![Merchandising Dashboard](Merchandising%20Dashboard%281%29.webp)
 
 ## Dashboard 3 – Inventory Dashboard
 
 Monitors closing stock, inventory valuation, dead stock, overstock exposure and stock availability.
 
-![Inventory Dashboard](Inventory-Dashboard.png)
+![Inventory Dashboard](Inventory%20Dashboard%281%29.webp)
 
 ## Dashboard 4 – Customer & Returns Dashboard
 
 Analyses customer purchasing behaviour, loyalty tiers, age groups, product return reasons and refund exposure.
 
-![Customer and Returns Dashboard](Customer-Returns-Dashboard.png)
+![Customer Returns Dashboard](Customer%20Returns%20Dashboard%281%29.webp)
 
 ## Key Business Findings
 
